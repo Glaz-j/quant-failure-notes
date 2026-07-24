@@ -1,0 +1,66 @@
+---
+title: "Qlib 量化研究失败之路"
+page-layout: full
+toc: false
+title-block-banner: false
+---
+
+::: {.hero}
+<div class="eyebrow">Qlib · A 股 · 研究复盘</div>
+
+# 从 Alpha158 到真实成交
+
+<p class="lede">一套 Qlib 量化研究系统的进化史：我们如何不断得到漂亮结果，又不断用更严格的实验亲手推翻它们。</p>
+
+<div class="hero-meta">
+  <span>日线与分钟</span>
+  <span>财务与新闻</span>
+  <span>因子挖掘</span>
+  <span>组合与执行</span>
+  <span>失败复盘</span>
+</div>
+:::
+
+## 这不是模型排行榜
+
+这套博客记录的不是一条从“弱模型”走向“强模型”的直线。真实的研究过程更像反复循环：提出假设、跑出结果、发现口径问题、推翻结论，然后把失败留下的工具和原则带进下一轮实验。
+
+::: {.research-rule}
+**贯穿全系列的问题：** 一个在回测里看起来有效的信号，经过时间对齐、样本外检验、组合构建、交易成本和真实成交约束之后，还剩下什么？
+:::
+
+## 十卷研究地图
+
+<div class="volume-grid">
+  <a class="volume-card" href="series/00-overview.html"><span class="number">VOLUME 00</span><h3>项目总览</h3><p>为什么称它为“失败之路”，以及整个研究系统如何一步步形成。</p></a>
+  <a class="volume-card" href="series/01-alpha158.html"><span class="number">VOLUME 01</span><h3>日线与 Alpha158</h3><p>从数据、标签和标准复现开始，建立所有后续实验的控制组。</p></a>
+  <a class="volume-card" href="series/02-model-lineage.html"><span class="number">VOLUME 02</span><h3>Alpha360 与模型谱系</h3><p>ALSTM、TRA、HIST、DoubleEnsemble、MASTER，以及模型复杂度的代价。</p></a>
+  <a class="volume-card" href="series/03-minute-alpha.html"><span class="number">VOLUME 03</span><h3>分钟因子</h3><p>32GB 分钟数据、聚合特征、纯分钟模型、因子挖掘与入场择时。</p></a>
+  <a class="volume-card" href="series/04-fundamental.html"><span class="number">VOLUME 04</span><h3>财务慢变量</h3><p>从七类财务模块到 Fund4，以及快慢信息应该在哪里融合。</p></a>
+  <a class="volume-card" href="series/05-factor-mining.html"><span class="number">VOLUME 05</span><h3>因子挖掘</h3><p>AlphaGen、WorldQuant101、QuantaAlpha、AQ 与 Controlled Factor Lab。</p></a>
+  <a class="volume-card" href="series/06-alternative-data.html"><span class="number">VOLUME 06</span><h3>另类信息与市场结构</h3><p>新闻、行业轮动、市场状态，以及对传统技术分析的系统检验。</p></a>
+  <a class="volume-card" href="series/07-portfolio-experts.html"><span class="number">VOLUME 07</span><h3>组合与多专家系统</h3><p>多种子、多周期、专家池、门控与在线学习。</p></a>
+  <a class="volume-card" href="series/08-real-trading.html"><span class="number">VOLUME 08</span><h3>从回测到真实交易</h3><p>QMT、入场时机、涨停与盘口、TrueFill，以及回测幻觉的消失。</p></a>
+  <a class="volume-card" href="series/09-new-paradigm.html"><span class="number">FINAL VOLUME</span><h3>新研究范式</h3><p>从“有模型就跑”转向问题定义、强基线和实验晋级制度。</p></a>
+</div>
+
+## 从这里开始
+
+- [为什么我们把它称为“失败之路”](posts/00-road-of-failure/index.qmd)：先理解整套研究的四次转向。
+- [从零建立 A 股 Qlib 数据底座](posts/01-qlib-data-foundation/index.qmd)：从最基础的数据与时间语义开始。
+- [查看完整分卷目录](series.qmd)：按照主题选择阅读路线。
+- [查看研究时间线](timeline.qmd)：按照实验真实发生顺序回看项目。
+
+## 我们怎样描述“成功”
+
+在这个项目里，成功不只意味着年化收益更高。一次实验也可能因为下面这些结果而有价值：
+
+- 发现了一个未来函数或错误标签；
+- 证明复杂模型打不过简单基线；
+- 找到信号层和组合层之间的断裂；
+- 识别出只在特定市场状态有效的专家；
+- 建成可复用的数据、评估或执行工具；
+- 明确一个方向暂时不值得继续投入。
+
+这也是“失败之路”真正想保留下来的东西。
+

@@ -1,0 +1,84 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Qlib 量化研究失败之路"
+  description: "从 Alpha158 到真实成交：一套 Qlib 量化研究系统的进化史"
+  site-path: "/"
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: true
+  back-to-top-navigation: true
+  reader-mode: true
+  navbar:
+    pinned: true
+    left:
+      - text: "首页"
+        href: index.qmd
+      - text: "分卷目录"
+        href: series.qmd
+      - text: "研究时间线"
+        href: timeline.qmd
+      - text: "关于"
+        href: about.qmd
+  sidebar:
+    style: docked
+    collapse-level: 1
+    contents:
+      - section: "开始阅读"
+        contents:
+          - index.qmd
+          - series.qmd
+          - timeline.qmd
+      - section: "卷零 · 项目总览"
+        contents:
+          - series/00-overview.qmd
+          - posts/00-road-of-failure/index.qmd
+      - section: "卷一 · 日线与 Alpha158"
+        contents:
+          - series/01-alpha158.qmd
+          - posts/01-qlib-data-foundation/index.qmd
+      - section: "卷二 · Alpha360 与模型谱系"
+        contents:
+          - series/02-model-lineage.qmd
+      - section: "卷三 · 分钟因子"
+        contents:
+          - series/03-minute-alpha.qmd
+      - section: "卷四 · 财务慢变量"
+        contents:
+          - series/04-fundamental.qmd
+      - section: "卷五 · 因子挖掘"
+        contents:
+          - series/05-factor-mining.qmd
+      - section: "卷六 · 另类信息与市场结构"
+        contents:
+          - series/06-alternative-data.qmd
+      - section: "卷七 · 组合与多专家系统"
+        contents:
+          - series/07-portfolio-experts.qmd
+      - section: "卷八 · 从回测到真实交易"
+        contents:
+          - series/08-real-trading.qmd
+      - section: "终卷 · 新研究范式"
+        contents:
+          - series/09-new-paradigm.qmd
+      - about.qmd
+
+lang: zh
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    anchor-sections: true
+
+execute:
+  freeze: auto
